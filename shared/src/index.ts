@@ -45,7 +45,7 @@ export const WidgetSchema = z.object({
     colSpan: z.number(),
     rowSpan: z.number(),
   }),
-  data: z.any(), // Custom validation based on type
+  data: z.any().optional(), // Custom validation based on type
 });
 
 export type Widget = z.infer<typeof WidgetSchema>;
